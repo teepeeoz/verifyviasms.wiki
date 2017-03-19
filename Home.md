@@ -6,5 +6,5 @@ The content is being slowly constructed, so it is a little sparse at the moment.
 
 There are instructions for:
 
-* [Ubuntu install instructions](https://github.com/teepeeoz/verifyviasms/wiki/Ubuntu-Install)
+* [Ubuntu install](https://github.com/teepeeoz/verifyviasms/wiki/Ubuntu-Install)
  
