@@ -1,4 +1,4 @@
-# Welcome to the Verify via SMS wiki!
+## Welcome to the Verify via SMS wiki!
 
 The wiki is your source of documentation on the project.
 
