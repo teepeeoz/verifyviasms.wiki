@@ -24,22 +24,27 @@ If the PHP installation is good then you should get a message that there are set
 
 # Setting the environment
 
-There are alternative methods for setting Environment values
+There are alternative methods for setting Environment values that are required.  One of these methods is to use the Apache2 site configuration which described below.
 
    sudo nano /etc/apache2/sites-available/000-default.conf
 
-# Inside the virtual host configuration add
-    SetEnv TWILIO_SID <your SID>
-    SetEnv TWILIO_TOKEN <your token>
-    SetEnv TWILIO_NUMBER <your number>
+Inside the virtual host configuration add
+
+    SetEnv TWILIO_SID yourSID
+    SetEnv TWILIO_TOKEN yourToken
+    SetEnv TWILIO_NUMBER yourNumber
+
+**Note**: The values above are not enclosed in quotes
 
 Save the changes to "000-default.conf"
 
-Set the passphrase - optional
+## Optional Setting
+
+Set the passphrase used on screen to provide a level of control to limit the use of the capability if it is exposed to the Internet or even inside large internal networks
 
     sudo nano /var/www/html/settings.php
 
-Refer to settings text
+Choose a passphrase and find the sha256 hash of that passphrase. Use an online function to generate the hash such as [http://www.xorbin.com/tools/sha256-hash-calculator](http://www.xorbin.com/tools/sha256-hash-calculator).  Enter the sha256 for the passphrase hash: 
 
     $PASSPHRASE_HASH = "xxxxx";
 
@@ -53,12 +58,13 @@ Check that it works
 
     http://<name or ip>/
 
-
 # Finally
 
-Once you ave completed testing, 
-
-Change $COUNTER_MAX to set the maximum number of requests per day
+Once you ave completed testing, change $COUNTER_MAX to set the maximum number of requests per day
 
     sudo nano /var/www/html/settings.php
     $COUNTER_MAX = 12345;
+
+Save the settings and restart Apache2
+
+    sudo /etc/init.d/apache2 restart
