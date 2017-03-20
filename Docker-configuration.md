@@ -10,4 +10,4 @@ You can build the Docker image yourself or download it from [Docker Hub](https:/
 
 You will need to set your Twilio account details before execution in the sample below
 
-     docker run -d --name="vvs" -e TWILIO_SID="yourSID" -e TWILIO_TOKEN="yourToken" -e TWILIO_NUMBER="+yuorNumber" -p 80:80 teepeeoz/verifyviasms
+     docker run -d --name="vvs" -e TWILIO_SID="yourSID" -e TWILIO_TOKEN="yourToken" -e TWILIO_NUMBER="+yourNumber" -p 80:80 teepeeoz/verifyviasms
