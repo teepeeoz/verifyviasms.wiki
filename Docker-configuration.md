@@ -7,3 +7,7 @@ The docker file for Verify Via SMS is located in the docs folder https://github.
 You can build the Docker image yourself or download it from [Docker Hub](https://hub.docker.com/r/teepeeoz/verifyviasms/)
 
     docker pull teepeeoz/verifyviasms
+
+You will need to set your Twilio account details before execution in the sample below
+
+     docker run -d --name="vvs" -e TWILIO_SID="yourSID" -e TWILIO_TOKEN="yourToken" -e TWILIO_NUMBER="+yuorNumber" -p 80:80 teepeeoz/verifyviasms
