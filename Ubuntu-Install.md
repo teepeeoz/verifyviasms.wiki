@@ -68,3 +68,15 @@ Once you ave completed testing, change $COUNTER_MAX to set the maximum number of
 Save the settings and restart Apache2
 
     sudo /etc/init.d/apache2 restart
+
+# Debug
+
+If the Web page fails to execute or there are errors then check the log
+
+    sudo tail -n 10 /var/log/apache2/error_log
+
+Alternatively add display errors to the "index.php" file at the beginning
+
+    ini_set('display_errors', 1);
+    ini_set('display_startup_errors', 1);
+    error_reporting(E_ALL);
