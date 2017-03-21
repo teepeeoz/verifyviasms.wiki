@@ -10,7 +10,7 @@ Alternatively, you can manually execute the commands in the script
 
     cd ~
     sudo wget https://raw.githubusercontent.com/teepeeoz/verifyviasms/master/docs/ubuntu_install.sh
-    chmod +x ./ubuntu_install.sh
+    sudo chmod +x ./ubuntu_install.sh
 
 Execute the bash script 
 
