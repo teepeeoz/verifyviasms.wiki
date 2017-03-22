@@ -1,5 +1,6 @@
 # Installation on Ubuntu 16.04
 
+These installation instructions were tested on Oracle VM VirtualBox and Ubuntu Desktop 16.04 iso.
 
 Firstly ensure all your packages are up to date.
 
