@@ -24,7 +24,7 @@ Firstly ensure all your packages are up to date.
     sudo yum -y upgrade
 
 Once the upgrade has completed the quickest setup is by running the supplied bash script.
-Alternatively, you can manually execute the commands in the script
+Alternatively, you can manually execute the commands in the script with sudo as applicable
 
     cd ~
     sudo wget https://raw.githubusercontent.com/teepeeoz/verifyviasms/master/docs/amazon_ami_install.sh
