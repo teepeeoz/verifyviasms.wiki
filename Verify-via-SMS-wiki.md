@@ -8,7 +8,7 @@ There are instructions for:
 
 * [Ubuntu install](https://github.com/teepeeoz/verifyviasms/wiki/Ubuntu-Install)
 * [Amazon EC2 install](https://github.com/teepeeoz/verifyviasms/wiki/Amazon-EC2-Install)
-* [Digital Ocean install]
+* [Digital Ocean install](https://github.com/teepeeoz/verifyviasms/wiki/Digital-Ocean-Install)
 
 
 ### Security
